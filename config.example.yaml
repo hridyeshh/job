@@ -1,0 +1,52 @@
+# Copy to config.yaml and fill in your details. config.yaml is git-ignored.
+
+profile:
+  name: ""
+  email: ""
+  phone: ""
+  linkedin: ""                  # full URL
+  github: ""                    # username only
+  years_of_experience: null     # for example 2.5
+  target_roles: [software engineer, backend engineer]
+  locations: [Bangalore]        # cities, including any abroad, for example London
+  open_to_remote: true
+  min_salary: {}                # yearly, per currency, for example {INR: 2000000, USD: 90000}
+
+# platform: greenhouse, lever, ashby, amazon or manual.
+# To add a company, run: jobpilot detect "Company Name" --website https://company.com
+companies:
+  # Your five
+  - {name: Pinterest, platform: greenhouse, token: pinterest}
+  - {name: Jane Street, platform: greenhouse, token: janestreet}
+  - {name: Amazon, platform: amazon}      # searches your target_roles in your locations
+  - {name: Google, platform: manual, website: "https://www.google.com/about/careers/applications/jobs/results/"}
+  - {name: Netflix, platform: manual, website: "https://explore.jobs.netflix.net/careers"}
+
+  # Hiring in Bangalore, checked on 19 Dec 2026
+  - {name: Sarvam AI, platform: ashby, token: sarvam}
+  - {name: Tekion, platform: ashby, token: tekion}
+  - {name: Ema, platform: ashby, token: ema}
+  - {name: SpotDraft, platform: ashby, token: spotdraft}
+  - {name: Smallest AI, platform: ashby, token: smallest}
+  - {name: Giga, platform: ashby, token: gigaml}
+  - {name: Lyzr, platform: ashby, token: lyzr}
+  - {name: Razorpay, platform: greenhouse, token: razorpaysoftwareprivatelimited}
+  - {name: InMobi, platform: greenhouse, token: inmobi}
+  - {name: Glance, platform: greenhouse, token: glance}
+  - {name: Glean, platform: greenhouse, token: gleanwork}
+  - {name: Groww, platform: greenhouse, token: groww}
+  - {name: Observe.AI, platform: greenhouse, token: observeai}
+  - {name: Harness, platform: greenhouse, token: harnessinc}
+  - {name: Rubrik, platform: greenhouse, token: rubrik}
+  - {name: Databricks, platform: greenhouse, token: databricks}
+  - {name: Stripe, platform: greenhouse, token: stripe}
+  - {name: Meesho, platform: lever, token: meesho}
+  - {name: Hevo Data, platform: lever, token: hevodata}
+  - {name: Zeta, platform: lever, token: zeta}
+  - {name: CRED, platform: lever, token: cred}
+  - {name: FamPay, platform: lever, token: fampay}
+  - {name: MindTickle, platform: lever, token: mindtickle}
+  - {name: Paytm, platform: lever, token: paytm}
+  # Their board, SmartRecruiters, does not allow automated reading
+  - {name: Swiggy, platform: manual}
+  - {name: Freshworks, platform: manual}

@@ -1,0 +1,84 @@
+{
+ "jobs": [
+  {
+   "absolute_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8319154",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": true
+    }
+   ],
+   "internal_job_id": 3596462,
+   "location": {
+    "name": "San Francisco, CA, US; Remote, US"
+   },
+   "metadata": [
+    {
+     "id": 5955,
+     "name": "Employment Type",
+     "value": "Regular",
+     "value_type": "single_select"
+    },
+    {
+     "id": 16373425,
+     "name": "Career Track",
+     "value": "Individual Contributor",
+     "value_type": "single_select"
+    },
+    {
+     "id": 61175930,
+     "name": "Careers Page Department",
+     "value": [
+      "Sales"
+     ],
+     "value_type": "multi_select"
+    }
+   ],
+   "id": 8319154,
+   "updated_at": "2026-12-18T11:18:53-05:00",
+   "requisition_id": "R0008931",
+   "title": "Business Development, AI Product Partnerships",
+   "pay_input_ranges": [
+    {
+     "min_cents": 13200000,
+     "max_cents": 27200000,
+     "currency_type": "USD",
+     "title": "US based applicants only",
+     "blurb": "<p>At Pinterest we believe the workplace should be equitable, inclusive, and inspiring for every employee. In an effort to provide greater transparency, we are sharing the base salary range for this position. The position is also eligible for equity. Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise.</p>\n<p><em><span style=\"font-weight: 400;\">Information regarding the culture at Pinterest and benefits available for this position can be found <a href=\"https://www.pinterestcareers.com/pinterest-life/\" target=\"_blank\">here</a>.</span></em></p>"
+    }
+   ],
+   "company_name": "Pinterest",
+   "first_published": "2026-10-30T14:34:56-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Pinterest:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.&lt;/p&gt;\n&lt;p&gt;Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the&amp;nbsp;&lt;a href=&quot;https://www.pinterestcareers.com/our-life/pinflex/&quot;&gt;flexibil",
+   "departments": [
+    {
+     "id": 515,
+     "name": "Corporate Development",
+     "child_ids": [],
+     "parent_id": 84512
+    }
+   ],
+   "offices": [
+    {
+     "id": 83,
+     "name": "San Francisco",
+     "location": "San Francisco, CA, US",
+     "child_ids": [],
+     "parent_id": 78376
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": false,
+   "ai_opt_out_request_url": "http://app.greenhouse.io/ai_opt_out_request/job_post/8319154/ai_opt_out"
+  }
+ ],
+ "meta": {
+  "total": 130
+ }
+}

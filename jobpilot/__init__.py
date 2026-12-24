@@ -1,0 +1,2 @@
+class JobPilotError(Exception):
+    """A problem the user can act on. The CLI prints the message without a traceback."""
